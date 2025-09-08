@@ -1,7 +1,8 @@
-<!-- src/components/UserList.vue -->
 <template>
   <div class="table-responsive">
-    <table class="table table-striped table-bordered">
+    <table
+      class="table table-dark table-striped table-bordered border-secondary"
+    >
       <thead class="table-dark">
         <tr>
           <th>Nombre</th>
@@ -14,10 +15,16 @@
           <td>{{ user.name }}</td>
           <td>{{ user.email }}</td>
           <td>
-            <button class="btn btn-warning btn-sm me-2" @click="edit(user)">
+            <button
+              class="btn btn-outline-warning btn-sm me-2"
+              @click="edit(user)"
+            >
               Editar
             </button>
-            <button class="btn btn-danger btn-sm" @click="remove(user.id)">
+            <button
+              class="btn btn-outline-danger btn-sm"
+              @click="remove(user.id)"
+            >
               Eliminar
             </button>
           </td>
@@ -35,13 +42,13 @@
     ref="modalRef"
   >
     <div class="modal-dialog">
-      <div class="modal-content">
+      <div class="modal-content bg-dark text-light border-secondary">
         <form @submit.prevent="updateUser">
-          <div class="modal-header">
+          <div class="modal-header border-secondary">
             <h5 class="modal-title">Editar Usuario</h5>
             <button
               type="button"
-              class="btn-close"
+              class="btn-close btn-close-white"
               data-bs-dismiss="modal"
             ></button>
           </div>
@@ -51,7 +58,7 @@
               <input
                 v-model="edited.name"
                 type="text"
-                class="form-control"
+                class="form-control bg-dark text-light border-secondary"
                 required
               />
             </div>
@@ -60,12 +67,12 @@
               <input
                 v-model="edited.email"
                 type="email"
-                class="form-control"
+                class="form-control bg-dark text-light border-secondary"
                 required
               />
             </div>
           </div>
-          <div class="modal-footer">
+          <div class="modal-footer border-secondary">
             <button class="btn btn-secondary" data-bs-dismiss="modal">
               Cancelar
             </button>

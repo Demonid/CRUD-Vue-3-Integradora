@@ -1,4 +1,3 @@
-<!-- src/views/Home.vue -->
 <template>
   <div>
     <h1 class="mb-4">Gestión de Usuarios</h1>

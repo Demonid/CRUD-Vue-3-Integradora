@@ -1,4 +1,3 @@
-<!-- src/components/UserForm.vue -->
 <template>
   <form @submit.prevent="addUser" class="mb-4">
     <div class="row g-2 align-items-end">
@@ -6,7 +5,7 @@
         <input
           v-model="name"
           type="text"
-          class="form-control"
+          class="form-control bg-dark text-light border-secondary"
           placeholder="Nombre"
           required
         />
@@ -15,7 +14,7 @@
         <input
           v-model="email"
           type="email"
-          class="form-control"
+          class="form-control bg-dark text-light border-secondary"
           placeholder="Correo"
           required
         />
